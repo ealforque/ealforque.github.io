@@ -38,9 +38,9 @@ useScrollReveal()
             <div class="flex items-start gap-4">
               <dt class="w-1/5 shrink-0 text-muted">Working in</dt>
               <dd class="w-4/5 text-right">
-                Node.js, Express, TypeScript, GitHub Actions, Jest, Vue.js, OpenAI, Tailwind,
-                Sequelize, PHP, Laravel, PHPUnit, RBAC, RabbitMQ, Webhooks, ESLint, MySQL · SQL
-                Server, Microsoft Fabric, Snowflake, Azure, Linode, Terraform
+                Node.js, Express, TypeScript, GitHub Actions, Jest, Vue.js, React, OpenAI,
+                Tailwind, Sequelize, PHP, Laravel, PHPUnit, RBAC, RabbitMQ, Webhooks, Stripe,
+                MySQL, SQL Server, Microsoft Fabric, Snowflake, Azure, Terraform
               </dd>
             </div>
             <div class="flex items-start gap-4">

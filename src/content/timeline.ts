@@ -64,16 +64,82 @@ const MERIDIAN_DISCIPLINES = [
   'Test Driven Development'
 ]
 
-export const timeline: TimelineEpisode[] = [
+const projectTimeline: TimelineEpisode[] = [
+  {
+    id: 'event-raffle',
+    number: '01',
+    title: 'Raffle and Fundraising Platform',
+    org: 'GemLife · Public checkout + operations portal',
+    date: 'Nov 2026 — Present',
+    shortDate: '2026 · 11',
+    description:
+      'An end-to-end event ticketing and fundraising platform spanning public checkout, ticket bundles, cash and online payments, reservation expiry, Stripe webhooks, winner notifications, and administrative transaction and fundraising reporting.',
+    stack: ['Node.js', 'Express', 'TypeScript', 'Sequelize', 'MySQL', 'Vue.js', 'Stripe', 'JWT', 'Jest'],
+    integrations: ['Stripe'],
+    disciplines: CORE_DISCIPLINES,
+    repoUrl: 'https://github.com/ealforque'
+  },
+  {
+    id: 'resident-operations',
+    number: '02',
+    title: 'Homeowners and Resident Backend Services',
+    org: 'GemLife · Resident, agreement, and concession-card workflows',
+    date: 'Nov 2026 — Present',
+    shortDate: '2026 · 11',
+    description:
+      'Resident-facing and internal service workflows covering homeowner lookup, agreement validation, resident service requests, OSC defect routing, concession-card processing, and permission-guarded API operations.',
+    stack: [
+      'Node.js',
+      'Express',
+      'TypeScript',
+      'Sequelize',
+      'MySQL',
+      'Azure Blob Storage',
+      'Azure OpenAI',
+      'Jest',
+      'RBAC'
+    ],
+    integrations: ['Plexa', 'Onsite Companion', 'Azure Blob Storage', 'Azure OpenAI'],
+    disciplines: CORE_DISCIPLINES,
+    repoUrl: 'https://github.com/ealforque'
+  },
+  {
+    id: 'estimate-po-workflows',
+    number: '03',
+    title: 'Estimating and Purchase Order Backend Services',
+    org: 'GemLife · Procurement workflow platform',
+    date: 'Oct 2026 — Present',
+    shortDate: '2026 · 10',
+    description:
+      'Operational estimating and purchase-order backend services with bill-of-quantities summaries, supplier contacts and recipients, cost-centre colour tags, bulk processing, and resilient Plexa and Onsite Companion synchronization.',
+    stack: ['Node.js', 'Express', 'TypeScript', 'Vue.js', 'MySQL', 'Jest', 'GitHub Actions'],
+    integrations: ['Plexa', 'Onsite Companion'],
+    disciplines: CORE_DISCIPLINES,
+    repoUrl: 'https://github.com/ealforque'
+  },
+  {
+    id: 'secure-image-viewer',
+    number: '05',
+    title: 'Secure Resident Image Viewer',
+    org: 'GemLife · Protected RSR and concession-card media',
+    date: 'Oct 2026',
+    shortDate: '2026 · 10',
+    description:
+      'An authenticated image-viewing experience for protected resident service request and concession-card documents, with portal SSO handoff, dynamic sign-in prompts, distinct resource keys, and upstream API error feedback.',
+    stack: ['React', 'TypeScript', 'Vite', 'SSO', 'Jest'],
+    integrations: ['Application Portal', 'Microsoft SSO'],
+    disciplines: ['Authentication', 'Authorization', 'Secure Resource Handling', 'TDD'],
+    repoUrl: 'https://github.com/ealforque'
+  },
   {
     id: 'etl-pipelines',
-    number: '01',
+    number: '06',
     title: 'Distributed ETL and Data Synchronization Pipelines',
     org: 'GemLife · Node + TypeScript',
     date: 'Jul 2025 — Present',
     shortDate: '2025 · 07',
     description:
-      'A scalable, fault-tolerant ETL framework orchestrating data ingestion across multiple heterogeneous systems — Onsite Companion, Plexa, SimPro, and BrightFox. Stream-based processing, runtime-safe schema validation, and normalization/enrichment layers deliver reliable data downstream with high observability and resilience.',
+      'A scalable, fault-tolerant ETL framework orchestrating data ingestion across Onsite Companion, Plexa, SimPro, TechnologyOne, BrightFox, and Microsoft Fabric. Scheduled jobs cover operational records, document types, and defect categories while stream processing, runtime-safe validation, and normalization deliver reliable downstream data.',
     architecture: [
       {
         id: 'extract',
@@ -136,6 +202,7 @@ export const timeline: TimelineEpisode[] = [
       'SimPro',
       'TechnologyOne',
       'BrightFox',
+      'Microsoft Fabric',
       'Microsoft Teams'
     ],
     disciplines: CORE_DISCIPLINES,
@@ -143,7 +210,7 @@ export const timeline: TimelineEpisode[] = [
   },
   {
     id: 'hr-onboarding-bridge',
-    number: '02',
+    number: '07',
     title: 'HR Personnel Onboarding Bridge Service',
     org: 'GemLife · IntelliHR → HR3',
     date: 'Aug 2025',
@@ -207,7 +274,7 @@ export const timeline: TimelineEpisode[] = [
   },
   {
     id: 'po-sync',
-    number: '03',
+    number: '08',
     title: 'Bi-Directional Data Synchronization Service',
     org: 'GemLife · Plexa ↔ Onsite Companion',
     date: 'Sep 2025',
@@ -278,13 +345,13 @@ export const timeline: TimelineEpisode[] = [
   },
   {
     id: 'api-aggregator',
-    number: '04',
+    number: '09',
     title: 'API Aggregation Backend Service',
     org: 'GemLife · Internal Gateway',
     date: 'Oct 2025',
     shortDate: '2025 · 10',
     description:
-      'A centralized API gateway/aggregator that unifies multiple backend services into a single, well-shaped interface for downstream consumers. Handles request orchestration, response transformation, and caching strategies to keep the experience fast and consistent.',
+      'A centralized API gateway and integration boundary that unifies backend services for downstream consumers. It handles request orchestration, response transformation, trusted-proxy-aware rate limiting, webhook delivery, and vendor-specific authentication while preserving consistent domain contracts.',
     architecture: [
       {
         id: 'extract',
@@ -352,6 +419,7 @@ export const timeline: TimelineEpisode[] = [
       'IntelliHR',
       'HR3',
       'ABR',
+      'Pluss',
       'Microsoft Graph',
       'Microsoft Teams'
     ],
@@ -360,7 +428,7 @@ export const timeline: TimelineEpisode[] = [
   },
   {
     id: 'unified-app-sso-portal',
-    number: '05',
+    number: '10',
     title: 'Unified Application SSO Authentication and Authorization Portal',
     org: 'GemLife · Unified access gateway',
     date: 'Nov 2025',
@@ -374,7 +442,7 @@ export const timeline: TimelineEpisode[] = [
   },
   {
     id: 'simpro-dashboards-portal',
-    number: '06',
+    number: '11',
     title: 'SimPro Dashboards Portal',
     org: 'GemLife · Unified analytics portal',
     date: 'Dec 2025',
@@ -396,8 +464,8 @@ export const timeline: TimelineEpisode[] = [
   },
   {
     id: 'sds-filesearch',
-    number: '07',
-    title: 'SDS File Search (Semantic + MCP / OpenAI)',
+    number: '12',
+    title: 'SDS File Search Backend Services',
     org: 'GemLife · AI document retrieval',
     date: 'Nov 2025',
     shortDate: '2025 · 11',
@@ -1083,3 +1151,25 @@ export const timeline: TimelineEpisode[] = [
     repoUrl: 'https://github.com/ealforque'
   }
 ]
+
+const projectOrder = [
+  'etl-pipelines',
+  'api-aggregator',
+  'po-sync',
+  'hr-onboarding-bridge',
+  'sds-filesearch',
+  'unified-app-sso-portal',
+  'estimate-po-workflows',
+  'resident-operations',
+  'event-raffle'
+]
+
+const orderedProjects = projectOrder.flatMap((id) =>
+  projectTimeline.filter((project) => project.id === id)
+)
+const remainingProjects = projectTimeline.filter((project) => !projectOrder.includes(project.id))
+
+export const timeline = [...orderedProjects, ...remainingProjects].map((project, index) => ({
+  ...project,
+  number: String(index + 1).padStart(2, '0')
+}))

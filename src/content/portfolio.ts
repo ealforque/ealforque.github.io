@@ -15,6 +15,16 @@ export interface EducationEntry {
   detail: string
 }
 
+export interface SkillsAssessment {
+  assessingAuthority: string
+  assessmentType: string
+  anzscoCode: string
+  occupation: string
+  lodgementDate: string
+  outcome: 'Approved'
+  outcomeDate: string
+}
+
 export const profile = {
   name: 'Eric Alforque',
   firstName: 'Eric',
@@ -22,7 +32,7 @@ export const profile = {
   role: 'Full Stack Software Developer',
   tagline: 'Requirements-driven engineering for small to mid-sized enterprises.',
   intro:
-    'Backend-focused software engineer with 10+ years building production systems across diverse domains. I specialize in API design and implementation, ETL and data synchronization pipelines, integration services, and end-to-end applications — architecting backend services that are well-tested, observable, and maintainable, with a track record of shipping reliable systems that organizations depend on.',
+    'Backend-focused software engineer with 10+ years building production systems across diverse domains. I specialize in API platforms, ETL and data synchronization pipelines, operational applications, and end-to-end integrations — shipping well-tested, observable systems that connect enterprise platforms with the teams that depend on them.',
   location: 'Bahrs Scrub, QLD, Australia',
   email: 'eric.alforque@gmail.com',
   phone: '0460 592 504',
@@ -61,12 +71,12 @@ export const strengths: { title: string; body: string }[] = [
 ]
 
 export const techStack = {
-  backend: ['PHP', 'Laravel', 'Node.js', 'TypeScript', 'Python', 'Jest', 'PHPUnit'],
+  backend: ['PHP', 'Laravel', 'Node.js', 'Express', 'TypeScript', 'Python', 'Jest', 'PHPUnit'],
   frontend: ['Vue 3', 'React', 'TypeScript', 'Tailwind', 'jQuery', 'Bootstrap'],
-  data: ['MySQL', 'PostgreSQL', 'Snowflake'],
-  patterns: ['MVC', 'REST API', 'DDD', 'TDD', 'Repository Pattern', 'Service Layer'],
+  data: ['MySQL', 'PostgreSQL', 'SQL Server', 'Snowflake', 'Microsoft Fabric'],
+  patterns: ['MVC', 'REST API', 'DDD', 'TDD', 'Repository Pattern', 'Service Layer', 'RBAC'],
   cloud: ['AWS', 'Azure', 'Linode', 'Terraform', 'Docker', 'GitHub Actions'],
-  tooling: ['JIRA', 'ClickUp', 'Azure DevOps', 'Slack', 'Algolia', 'OpenAI']
+  tooling: ['Sequelize', 'RabbitMQ', 'Stripe', 'JIRA', 'ClickUp', 'Azure DevOps', 'OpenAI']
 }
 
 export const experience: ExperienceEntry[] = [
@@ -77,14 +87,25 @@ export const experience: ExperienceEntry[] = [
     location: 'Helensvale, QLD, Australia',
     type: 'Full Time',
     achievements: [
-      'Implemented the backend API as an API gateway / proxy layer for all vendor integrations.',
-      'Built integration for IntelliHR ↔ HR3 payroll onboarding sync.',
-      'Built integration for OnSite Companion ↔ Plexa for purchase orders and service providers.',
-      'Implemented data ETL ingestors for OnSite Companion, Plexa, Technology One and BrightFox.',
-      'Achieved 100% codebase test coverage with Jest across new services.',
-      'Set up Azure infrastructure: DevOps pipelines, VMs, App Gateway, automated deployment, MySQL.'
+      'Built and extended a centralized integration platform and scheduled data pipelines connecting construction, procurement, CRM, workforce, HR, ERP, and document systems.',
+      'Delivered IntelliHR ↔ HR3 onboarding and Onsite Companion ↔ Plexa purchase-order, project, and supplier synchronization workflows.',
+      'Implemented ETL and scheduled ingestion for operational records, OSC document types and defect categories, BrightFox, SimPro, TechnologyOne, and Microsoft Fabric.',
+      'Shipped event raffle, estimate and purchase-order, homeowner and RSR, analytics, secure image, SSO, and AI document-search applications.',
+      'Added resilient vendor authentication, webhook delivery, proxy-aware rate limiting, retry handling, and explicit failure reporting across integration services.',
+      'Maintained high Jest coverage while delivering through Azure and GitHub Actions CI/CD pipelines.'
     ],
-    stack: ['Node.js', 'TypeScript', 'MySQL', 'Vue 3', 'Azure', 'Azure DevOps', 'GitHub']
+    stack: [
+      'Node.js',
+      'TypeScript',
+      'Express',
+      'Vue 3',
+      'React',
+      'MySQL',
+      'SQL Server',
+      'RabbitMQ',
+      'Azure',
+      'GitHub Actions'
+    ]
   },
   {
     company: 'StrongRoom AI',
@@ -264,5 +285,26 @@ export const education: EducationEntry[] = [
     duration: 'Ongoing',
     detail:
       'Maintain published NPM packages (Sequelize Field Parser, Axios HTTP Logger) with 100% Jest coverage. Build full-stack reference systems (NexFile, UAuth) to keep architectural patterns sharp.'
+  }
+]
+
+export const skillsAssessments: SkillsAssessment[] = [
+  {
+    assessingAuthority: 'Australian Computer Society',
+    assessmentType: 'Skills Assessment for Migration - General Occupations',
+    anzscoCode: '261312',
+    occupation: 'Developer Programmer',
+    lodgementDate: '30 Apr 2026',
+    outcome: 'Approved',
+    outcomeDate: '2 Jun 2026'
+  },
+  {
+    assessingAuthority: 'Australian Computer Society',
+    assessmentType: 'Skills Assessment for Migration - General Occupations',
+    anzscoCode: '261313',
+    occupation: 'Software Engineer',
+    lodgementDate: '30 Apr 2026',
+    outcome: 'Approved',
+    outcomeDate: '2 Jun 2026'
   }
 ]
