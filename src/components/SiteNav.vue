@@ -13,6 +13,7 @@ const links = [
   { to: '/experience', label: 'Experience' },
   { to: '/projects', label: 'Projects' },
   { to: '/education', label: 'Education' },
+  { to: '/certificates-assessments', label: 'Certification and Assessments' },
   { to: '/contact', label: 'Contact' }
 ]
 
@@ -53,7 +54,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
           <li v-for="l in links" :key="l.to">
             <RouterLink
               :to="l.to"
-              class="ui-weld relative inline-flex rounded-full px-4 py-2 text-sm text-ink-300 transition-colors duration-300 hover:text-white"
+              class="ui-weld relative inline-flex whitespace-nowrap rounded-full px-4 py-2 text-sm text-ink-300 transition-colors duration-300 hover:text-white"
               :class="{ 'text-white': route.path === l.to, 'is-active': route.path === l.to }"
             >
               <span
@@ -106,7 +107,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
             v-for="l in links"
             :key="l.to"
             :to="l.to"
-            class="ui-weld block rounded-xl px-4 py-3 text-sm text-ink-200 hover:bg-white/5"
+            class="ui-weld block whitespace-nowrap rounded-xl px-4 py-3 text-sm text-ink-200 hover:bg-white/5"
             :class="{ 'is-active': route.path === l.to }"
             @click="open = false"
           >

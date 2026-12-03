@@ -22,6 +22,12 @@ const routes: RouteRecordRaw[] = [
     meta: { title: 'Education' }
   },
   {
+    path: '/certificates-assessments',
+    name: 'certificates-assessments',
+    component: () => import('@/pages/CertificatesAssessmentsPage.vue'),
+    meta: { title: 'Certificates & Assessments' }
+  },
+  {
     path: '/contact',
     name: 'contact',
     component: () => import('@/pages/ContactPage.vue'),

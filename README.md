@@ -26,7 +26,7 @@ src/
   components/      # Reusable UI (nav, footer, backdrop, loader, page header)
   composables/     # useTheme, useCursor, useScrollReveal
   content/         # Portfolio data (profile, experience, projects, education)
-  pages/           # Route-level views (Home, About, Experience, Education, Projects, Contact)
+  pages/           # Route-level views (Home, About, Experience, Education, Assessments, Projects, Contact)
   router/          # vue-router config (lazy-loaded pages)
   App.vue
   main.ts
@@ -45,4 +45,4 @@ src/
 
 ## Customize
 
-Edit `src/content/portfolio.ts` to update profile, experience, education, and projects.
+Edit `src/content/portfolio.ts` to update profile, experience, education, assessments, and projects.
