@@ -14,11 +14,11 @@ useScrollReveal()
       subtitle="Professional technology certifications and formal assessments recognizing software engineering capabilities."
     />
 
-    <div class="mt-16 grid gap-6 lg:grid-cols-2">
+    <div class="mt-16 grid grid-cols-1 gap-6">
       <article
         v-for="certification in professionalCertifications"
         :key="certification.title"
-        class="reveal ui-weld group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:-translate-y-1 hover:border-white/20 sm:p-8 lg:col-span-2"
+        class="reveal ui-weld group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:-translate-y-1 hover:border-white/20 sm:p-8"
       >
         <div
           class="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-accent/15 blur-3xl transition group-hover:bg-accent/25"
