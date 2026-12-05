@@ -25,6 +25,13 @@ export interface SkillsAssessment {
   outcomeDate: string
 }
 
+export interface ProfessionalCertification {
+  title: string
+  issuer: string
+  program: string
+  year: string
+}
+
 export const profile = {
   name: 'Eric Alforque',
   firstName: 'Eric',
@@ -306,5 +313,14 @@ export const skillsAssessments: SkillsAssessment[] = [
     lodgementDate: '30 Apr 2026',
     outcome: 'Approved',
     outcomeDate: '2 Jun 2026'
+  }
+]
+
+export const professionalCertifications: ProfessionalCertification[] = [
+  {
+    title: 'IBM Certified Database Associate (DB2 Fundamentals)',
+    issuer: 'IBM',
+    program: 'IBM Professional Certification Program',
+    year: '2010'
   }
 ]

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import PageHeader from '@/components/PageHeader.vue'
-import { skillsAssessments } from '@/content/portfolio'
+import { professionalCertifications, skillsAssessments } from '@/content/portfolio'
 import { useScrollReveal } from '@/composables/useScrollReveal'
 
 useScrollReveal()
@@ -10,11 +10,41 @@ useScrollReveal()
   <section class="container-page pb-24">
     <PageHeader
       eyebrow="Certificates & Assessments"
-      title="Verified skills and professional assessments."
-      subtitle="Formal assessments recognizing professional software engineering capabilities for Australian migration."
+      title="Verified certifications and professional assessments."
+      subtitle="Professional technology certifications and formal assessments recognizing software engineering capabilities."
     />
 
     <div class="mt-16 grid gap-6 lg:grid-cols-2">
+      <article
+        v-for="certification in professionalCertifications"
+        :key="certification.title"
+        class="reveal ui-weld group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:-translate-y-1 hover:border-white/20 sm:p-8 lg:col-span-2"
+      >
+        <div
+          class="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-accent/15 blur-3xl transition group-hover:bg-accent/25"
+        />
+
+        <div class="relative">
+          <div class="flex flex-wrap items-start justify-between gap-6">
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-[0.3em] text-accent/80">
+                Professional Certification
+              </p>
+              <h2 class="heading mt-3 text-2xl">{{ certification.title }}</h2>
+              <p class="mt-2 text-sm text-ink-300">{{ certification.issuer }}</p>
+            </div>
+            <span class="chip">{{ certification.year }}</span>
+          </div>
+
+          <dl class="mt-8 border-t border-white/10 pt-6">
+            <dt class="font-mono text-[10px] uppercase tracking-[0.25em] text-ink-400">
+              Certification Program
+            </dt>
+            <dd class="mt-2 text-sm text-ink-100">{{ certification.program }}</dd>
+          </dl>
+        </div>
+      </article>
+
       <article
         v-for="assessment in skillsAssessments"
         :key="assessment.anzscoCode"
