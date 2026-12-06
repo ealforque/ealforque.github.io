@@ -295,7 +295,7 @@ export const education: EducationEntry[] = [
   }
 ]
 
-export const skillsAssessments: SkillsAssessment[] = [
+export const skillsAssessments: SkillsAssessment[] = ([
   {
     assessingAuthority: 'Australian Computer Society',
     assessmentType: 'Skills Assessment for Migration - General Occupations',
@@ -314,7 +314,9 @@ export const skillsAssessments: SkillsAssessment[] = [
     outcome: 'Approved',
     outcomeDate: '2 Jun 2026'
   }
-]
+] satisfies SkillsAssessment[]).sort(
+  (left, right) => Date.parse(right.outcomeDate) - Date.parse(left.outcomeDate)
+)
 
 export const professionalCertifications: ProfessionalCertification[] = [
   {
@@ -323,4 +325,4 @@ export const professionalCertifications: ProfessionalCertification[] = [
     program: 'IBM Professional Certification Program',
     year: '2010'
   }
-]
+].sort((left, right) => Number(right.year) - Number(left.year))
